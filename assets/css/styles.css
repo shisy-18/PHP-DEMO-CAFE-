@@ -1,0 +1,131 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.drinks {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdf6f0;
+    color: #3e2723;
+    line-height: 1.6;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===== TITLES ===== */
+.title {
+    font-size: 28px;
+    color: #6d4c41;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #6d4c41;
+    padding-bottom: 10px;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    margin-bottom: 30px;
+}
+
+/* ===== MENU ITEMS ===== */
+.item {
+    background-color: #fff8f3;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.price {
+    color: #6d4c41;
+}
+
+.caption {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #5d4037;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #4e342e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    flex-wrap: wrap;
+}
+
+.footer .col {
+    flex: 1;
+    font-size: 20px;
+    text-align: left;
+}
+
+.footer .bottom {
+    flex: 1;
+    text-align: right;
+    font-size: 20px;
+}
+
+.footer a {
+    color: #d7ccc8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .item-header {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .footer .bottom {
+        text-align: left;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .item-header {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdf6f0;
+    color: #3e2723;
+    line-height: 1.6;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.title {
+    font-size: 28px;
+    color: #6d4c41;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #6d4c41;
+    padding-bottom: 10px;
+}
+.about {
+    background-color: #fff8f3;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.about p {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #5d4037;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.footer {
+    background-color: #4e342e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    flex-wrap: wrap;
+}
+
+.footer .col {
+    flex: 1;
+    font-size: 20px;
+    text-align: left;
+}
+
+.footer .bottom {
+    flex: 1;
+    text-align: right;
+    font-size: 20px;
+}
+
+.footer a {
+    color: #d7ccc8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+    .about {
+        padding: 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .footer .bottom {
+        text-align: left;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
